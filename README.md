@@ -24,5 +24,5 @@ Dataset publik berisi 579 data awal dan 566 data setelah penghapusan duplikat.
 3. Jalankan seluruh sel kode secara berurutan.
 
 ## File Repository
-- `Kalasifikasi_penyakit_hati.ipynb` — Kode program penelitian.
-- Paper PDF — Laporan hasil penelitian.
+- `Kalasifikasi_penyakit_hati.ipynb` merupakan Kode program penelitian.
+- Paper PDF perupakan Laporan hasil penelitian.
